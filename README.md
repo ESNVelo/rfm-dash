@@ -65,7 +65,11 @@ python3 -m venv venv
 \\venv\\Scripts\\activate
 ```
 ### 4. Install the required libraries from the requirements.txt file.
+```bash
 pip install -r requirements.txt
+```
 
 ### 5. Run the Streamlit application.
+```bash
 streamlit run app.py
+```
